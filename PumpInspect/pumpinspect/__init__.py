@@ -1,1 +1,0 @@
-"""PumpInspect inspection stand."""
